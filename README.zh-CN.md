@@ -12,6 +12,7 @@
 |------|------|
 | [`crypto-news-collect`](./skills/crypto-news-collect/SKILL.md) | 按配置采集并去重新闻 |
 | [`news-judge`](./skills/news-judge/SKILL.md) | 将新闻判分为 BUY / SELL / NONE / ASK_USER |
+| [`daily-mood`](./skills/daily-mood/SKILL.md) | 为 `news-judge` 提供币种的每日情绪（可选，需要 AssetFeed API Key） |
 | [`binance-spot-trade`](./skills/binance-spot-trade/SKILL.md) | 现货下单与风控（以 Binance 为参考实现，可替换交易所） |
 | [`daily-trading-run`](./skills/daily-trading-run/SKILL.md) | 编排单次完整交易循环 |
 | [`trade-report`](./skills/trade-report/SKILL.md) | 根据日志生成日报/会话报告 |

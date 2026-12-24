@@ -12,6 +12,7 @@ This repository ships **skills + safety rules + a config template**. It does **n
 |-------|---------|
 | [`crypto-news-collect`](./skills/crypto-news-collect/SKILL.md) | Fetch & dedupe news from configured sources |
 | [`news-judge`](./skills/news-judge/SKILL.md) | Score an item → BUY / SELL / NONE / ASK_USER JSON |
+| [`daily-mood`](./skills/daily-mood/SKILL.md) | Optional daily sentiment of a coin for `news-judge` (AssetFeed API key) |
 | [`binance-spot-trade`](./skills/binance-spot-trade/SKILL.md) | Spot order flow with caps & filters (Binance reference, swappable) |
 | [`daily-trading-run`](./skills/daily-trading-run/SKILL.md) | Orchestrate one full cycle |
 | [`trade-report`](./skills/trade-report/SKILL.md) | Daily / session report from logs |
@@ -44,6 +45,7 @@ agent-trading-skills/
 └── skills/
     ├── crypto-news-collect/SKILL.md
     ├── news-judge/SKILL.md
+    ├── daily-mood/SKILL.md
     ├── binance-spot-trade/SKILL.md
     ├── daily-trading-run/SKILL.md
     ├── trade-report/SKILL.md
